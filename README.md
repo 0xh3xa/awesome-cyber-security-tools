@@ -207,15 +207,16 @@
 
 #### Passive Information Gathering
 
-- [**BuiltWith**](https://builtwith.com) – Identify technologies, frameworks, and services used by websites.  
-- [**Wappalyzer**](https://www.wappalyzer.com) – Detect web technologies including CMS, frameworks, analytics, and servers.  
-- [**WhatWeb**](https://github.com/urbanadventurer/WhatWeb) – Website fingerprinting tool to identify web technologies.  
-- [**HTTrack**](https://www.httrack.com) – Website mirroring tool for offline analysis.  
-- [**WHOIS**](https://www.iana.org/whois) – Query domain registration and ownership information.  
+- [**BuiltWith**](https://builtwith.com) – Identify technologies, frameworks, and services used by websites.
+- [**Google Dorking**](https://www.exploit-db.com/google-hacking-database) – Advanced search techniques to discover exposed information.
+- [**HTTrack**](https://www.httrack.com) – Website mirroring tool for offline analysis.
 - [**Netcraft**](https://sitereport.netcraft.com/) – Checking the technology and infrastructure of any site.
 - [**Sublist3r**](https://github.com/aboul3la/Sublist3r) – Fast subdomains enumeration tool for penetration testers.
-- [**Google Dorking**](https://www.exploit-db.com/google-hacking-database) – Advanced search techniques to discover exposed information.  
-- [**theHarvester**](https://github.com/laramies/theHarvester) – Gather emails, subdomains, hosts, and employee names from public sources.  
+- [**theHarvester**](https://github.com/laramies/theHarvester) – Gather emails, subdomains, hosts, and employee names from public sources.
+- [**UserSearch**](https://usersearch.com/) – Research usernames, emails and phone numbers with integrated OSINT providers; limited free username checks, with an account and payment required for premium data.
+- [**Wappalyzer**](https://www.wappalyzer.com) – Detect web technologies including CMS, frameworks, analytics, and servers.
+- [**WhatWeb**](https://github.com/urbanadventurer/WhatWeb) – Website fingerprinting tool to identify web technologies.
+- [**WHOIS**](https://www.iana.org/whois) – Query domain registration and ownership information.
 
 #### Active Information Gathering
 
