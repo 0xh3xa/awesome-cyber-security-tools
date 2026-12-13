@@ -137,6 +137,7 @@
 
 ### Dynamic Analysis Tools
 
+- [**BrowserBox**](https://browserbox.io/go/int-awesome-cyber-security-tools?to=evaluate) - Commercial self-hosted remote browser isolation (RBI) for inspecting suspicious URLs and PDFs off-endpoint with DLP controls and remote DevTools.
 - [**Cuckoo Sandbox**](https://github.com/cuckoosandbox/cuckoo) - Automated malware analysis system.
 - [**Sandboxie**](https://www.sandboxie.com) - Isolates applications in a virtual sandbox.
 - [**Fakenet-NG**](https://github.com/mandiant/flare-fakenet-ng) - Fake network environment for malware analysis.
