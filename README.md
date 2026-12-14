@@ -253,6 +253,7 @@
 - [**The Sleuth Kit (TSK)**](https://www.sleuthkit.org) - A library and collection of command-line tools for digital forensics.
 - [**Autopsy**](https://www.sleuthkit.org/autopsy) - Digital forensics platform and graphical interface.
 - [**FTK Imager**](https://accessdata.com/product-download/ftk-imager-version-4.2) - Forensic imaging tool.
+- [**PDF Redaction Leak Checker**](https://github.com/oneguo-boop/pdf-redaction-leak-checker) - MIT-licensed offline CLI and browser auditor that inspects redacted PDFs for hidden text layers, raw/hex/UTF-16BE `FlateDecode` stream leaks, unscrubbed XMP/Info metadata, and incremental `%%EOF` revisions.
 - [**X1 Search**](https://www.x1.com/products/x1-search) - Forensic search and data extraction tool.
 - [**Bulk Extractor**](https://github.com/simsong/bulk_extractor) - Extracts useful information from disk images.
 
