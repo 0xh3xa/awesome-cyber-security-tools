@@ -231,6 +231,7 @@
 ### Web Penetration Testing
 
 - [**Burp Suite**](https://portswigger.net/burp) - Integrated platform for web application security testing.
+- [**es-chromium**](https://eyalsec.com/tools/es-chromium) - Online DOM XSS scanner for pages you own or may test.
 - [**OWASP ZAP**](https://www.zaproxy.org) - Open-source web application security scanner.
 
 
