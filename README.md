@@ -231,6 +231,7 @@
 ### Web Penetration Testing
 
 - [**Burp Suite**](https://portswigger.net/burp) - Integrated platform for web application security testing.
+- [**HISN**](https://mohamedhanyegdm-sudo.github.io/hisn-vuln-tool/) - Arabic-first, single-file vulnerability assessment tool with CVSS v3.1 scoring, a 60-entry vulnerability playbook, CVE lookup and report generation.
 - [**OWASP ZAP**](https://www.zaproxy.org) - Open-source web application security scanner.
 
 
