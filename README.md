@@ -232,6 +232,7 @@
 
 - [**Burp Suite**](https://portswigger.net/burp) - Integrated platform for web application security testing.
 - [**OWASP ZAP**](https://www.zaproxy.org) - Open-source web application security scanner.
+- [**HackerMe**](https://hackerme.ai/) - External website security scanner with a free tier that explains findings and fixes in plain language.
 
 
 ### Mobile Penetration Testing
