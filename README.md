@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  A curated list of commonly used tools across the cybersecurity landscape â€” including
+  A curated list of commonly used tools across the cybersecurity landscape — including
   <strong>red team</strong>, <strong>blue team</strong>, <strong>malware analysis</strong>,
   <strong>reverse engineering</strong>, <strong>OSINT</strong>, and <strong>cloud security</strong>.
 </p>
@@ -150,15 +150,15 @@
 
 ### Threat Intelligence
 
-- [**VirusTotal**](https://www.virustotal.com) â€“ Free service for scanning files and URLs to detect malware and gather threat intelligence.
-- [**MISP**](https://www.misp-project.org) â€“ Open-source threat intelligence platform for sharing, storing, and correlating indicators of compromise (IOCs).  
-- [**OpenCTI**](https://www.opencti.io) â€“ Open-source platform for managing cyber threat intelligence knowledge and observables.  
-- [**AlienVault OTX**](https://otx.alienvault.com) â€“ Open Threat Exchange platform for community-driven threat intelligence and IOCs.  
-- [**Recorded Future**](https://www.recordedfuture.com) â€“ Commercial threat intelligence platform providing real-time threat analysis and risk scoring.  
-- [**ThreatConnect**](https://threatconnect.com) â€“ Threat intelligence platform combining data aggregation, analytics, and response workflows.  
-- [**CIRCL**](https://www.circl.lu/services) â€“ Computer Incident Response Center Luxembourg; provides threat intelligence feeds and malware analysis.  
-- [**Hybrid Analysis**](https://www.hybrid-analysis.com) â€“ Malware analysis service with detailed threat intelligence reports.  
-- [**Abuse.ch**](https://abuse.ch) â€“ Provides threat feeds such as ransomware and malware campaign trackers.  
+- [**VirusTotal**](https://www.virustotal.com) – Free service for scanning files and URLs to detect malware and gather threat intelligence.
+- [**MISP**](https://www.misp-project.org) – Open-source threat intelligence platform for sharing, storing, and correlating indicators of compromise (IOCs).  
+- [**OpenCTI**](https://www.opencti.io) – Open-source platform for managing cyber threat intelligence knowledge and observables.  
+- [**AlienVault OTX**](https://otx.alienvault.com) – Open Threat Exchange platform for community-driven threat intelligence and IOCs.  
+- [**Recorded Future**](https://www.recordedfuture.com) – Commercial threat intelligence platform providing real-time threat analysis and risk scoring.  
+- [**ThreatConnect**](https://threatconnect.com) – Threat intelligence platform combining data aggregation, analytics, and response workflows.  
+- [**CIRCL**](https://www.circl.lu/services) – Computer Incident Response Center Luxembourg; provides threat intelligence feeds and malware analysis.  
+- [**Hybrid Analysis**](https://www.hybrid-analysis.com) – Malware analysis service with detailed threat intelligence reports.  
+- [**Abuse.ch**](https://abuse.ch) – Provides threat feeds such as ransomware and malware campaign trackers.  
 - [**autosecure**](https://github.com/vincentkoc/autosecure) - Threat-feed IP block automation for Linux and macOS firewalls.
 
 ---
@@ -209,24 +209,24 @@
 
 #### Passive Information Gathering
 
-- [**BuiltWith**](https://builtwith.com) â€“ Identify technologies, frameworks, and services used by websites.
-- [**Google Dorking**](https://www.exploit-db.com/google-hacking-database) â€“ Advanced search techniques to discover exposed information.
-- [**HTTrack**](https://www.httrack.com) â€“ Website mirroring tool for offline analysis.
-- [**Netcraft**](https://sitereport.netcraft.com/) â€“ Checking the technology and infrastructure of any site.
-- [**Sublist3r**](https://github.com/aboul3la/Sublist3r) â€“ Fast subdomains enumeration tool for penetration testers.
-- [**theHarvester**](https://github.com/laramies/theHarvester) â€“ Gather emails, subdomains, hosts, and employee names from public sources.
-- [**UserSearch**](https://usersearch.com/) â€“ Research usernames, emails and phone numbers with integrated OSINT providers; limited free username checks, with an account and payment required for premium data.
-- [**Wappalyzer**](https://www.wappalyzer.com) â€“ Detect web technologies including CMS, frameworks, analytics, and servers.
-- [**WhatWeb**](https://github.com/urbanadventurer/WhatWeb) â€“ Website fingerprinting tool to identify web technologies.
-- [**WHOIS**](https://www.iana.org/whois) â€“ Query domain registration and ownership information.
+- [**BuiltWith**](https://builtwith.com) – Identify technologies, frameworks, and services used by websites.
+- [**Google Dorking**](https://www.exploit-db.com/google-hacking-database) – Advanced search techniques to discover exposed information.
+- [**HTTrack**](https://www.httrack.com) – Website mirroring tool for offline analysis.
+- [**Netcraft**](https://sitereport.netcraft.com/) – Checking the technology and infrastructure of any site.
+- [**Sublist3r**](https://github.com/aboul3la/Sublist3r) – Fast subdomains enumeration tool for penetration testers.
+- [**theHarvester**](https://github.com/laramies/theHarvester) – Gather emails, subdomains, hosts, and employee names from public sources.
+- [**UserSearch**](https://usersearch.com/) – Research usernames, emails and phone numbers with integrated OSINT providers; limited free username checks, with an account and payment required for premium data.
+- [**Wappalyzer**](https://www.wappalyzer.com) – Detect web technologies including CMS, frameworks, analytics, and servers.
+- [**WhatWeb**](https://github.com/urbanadventurer/WhatWeb) – Website fingerprinting tool to identify web technologies.
+- [**WHOIS**](https://www.iana.org/whois) – Query domain registration and ownership information.
 
 #### Active Information Gathering
 
-- [**Nmap**](https://nmap.org) â€“ Network scanning and discovery tool for hosts, services, and ports.  
-- [**dnsrecon**](https://github.com/darkoperator/dnsrecon) â€“ Perform DNS enumeration using direct queries and brute forcing.  
-- [**dnsenum**](https://github.com/fwaeytens/dnsenum) â€“ DNS enumeration tool supporting zone transfers and brute-force attacks.  
-- [**Netdiscover**](https://github.com/alexxy/netdiscover) â€“ Active and passive ARP reconnaissance tool.  
-- [**wafw00f**](https://github.com/EnableSecurity/wafw00f) â€“ Identify and fingerprint web application firewalls (WAFs).
+- [**Nmap**](https://nmap.org) – Network scanning and discovery tool for hosts, services, and ports.  
+- [**dnsrecon**](https://github.com/darkoperator/dnsrecon) – Perform DNS enumeration using direct queries and brute forcing.  
+- [**dnsenum**](https://github.com/fwaeytens/dnsenum) – DNS enumeration tool supporting zone transfers and brute-force attacks.  
+- [**Netdiscover**](https://github.com/alexxy/netdiscover) – Active and passive ARP reconnaissance tool.  
+- [**wafw00f**](https://github.com/EnableSecurity/wafw00f) – Identify and fingerprint web application firewalls (WAFs).
 
 ### Web Penetration Testing
 
@@ -276,7 +276,7 @@
 
 ## Contribute
 
-Contributions are always welcome ðŸ¤
+Contributions are always welcome 🤝
 
 Feel free to contribute by submitting a pull request or opening an issue to suggest improvements or additional tools.
 Please review the [Contribution Guidelines](CONTRIBUTING.md).
