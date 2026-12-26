@@ -230,6 +230,7 @@
 
 ### Web Penetration Testing
 
+- [**Barrion**](https://barrion.io/ai-pentesting) - Commercial agentic pentesting for web apps and APIs, on demand or on a schedule.
 - [**Burp Suite**](https://portswigger.net/burp) - Integrated platform for web application security testing.
 - [**OWASP ZAP**](https://www.zaproxy.org) - Open-source web application security scanner.
 
