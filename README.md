@@ -231,6 +231,7 @@
 ### Web Penetration Testing
 
 - [**Burp Suite**](https://portswigger.net/burp) - Integrated platform for web application security testing.
+- [**OpenAPI Security MCP**](https://github.com/R7lab/openapi-security-mcp) - Zero-dependency MCP server for OpenAPI OWASP API Top-10 audits, security header checks, SARIF export, and latency profiling.
 - [**OWASP ZAP**](https://www.zaproxy.org) - Open-source web application security scanner.
 
 
