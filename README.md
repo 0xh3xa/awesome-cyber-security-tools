@@ -225,6 +225,7 @@
 - [**Nmap**](https://nmap.org) – Network scanning and discovery tool for hosts, services, and ports.  
 - [**dnsrecon**](https://github.com/darkoperator/dnsrecon) – Perform DNS enumeration using direct queries and brute forcing.  
 - [**dnsenum**](https://github.com/fwaeytens/dnsenum) – DNS enumeration tool supporting zone transfers and brute-force attacks.  
+- [**EndpointRadar**](https://github.com/4ryanwalia/EndpointRadar) – Read-only Windows endpoint posture scanner with authorized network discovery and exposure review.  
 - [**Netdiscover**](https://github.com/alexxy/netdiscover) – Active and passive ARP reconnaissance tool.  
 - [**wafw00f**](https://github.com/EnableSecurity/wafw00f) – Identify and fingerprint web application firewalls (WAFs).
 
